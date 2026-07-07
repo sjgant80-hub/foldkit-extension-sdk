@@ -1,0 +1,25 @@
+{
+  "name": "@ai-native-solutions/foldkit-extension-extension-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser extension · foldkit sidebar on every page · κ classifier + F(S⃗) fingerprint + estate context menu · Chrome+Firefox · Manifest V3 · SPINE + F(S⃗) + κ bands + 6 ops",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "dist/", "README.md", "LICENSE"],
+  "keywords": ["sovereign", "estate", "isa", "konomi", "framework"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/foldkit-extension-extension-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/foldkit-extension-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
